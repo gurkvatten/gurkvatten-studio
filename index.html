@@ -1,13 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Gurkvatten Studios</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4e8">
+  <meta name="description" content="Gurkvatten Studios är Johan Karlssons verkstad för JBoy, pixelgrafik och Game Boy-experiment.">
+  <title>Gurkvatten Studios</title>
+  <script>
+    let theme;
+    try { theme = localStorage.getItem('gurkvatten-theme'); } catch {}
+    if (theme !== 'light' && theme !== 'dark') {
+      theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = theme;
+  </script>
 </head>
 <body>
-    <h1>Gurkvatten Studios</h1>
-    <p>Fresh games. Vintage hardware.</p>
-    <p>Coming soon...</p>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
