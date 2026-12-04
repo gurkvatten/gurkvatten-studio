@@ -17,7 +17,7 @@ export const copy = {
     jboy: 'En Game Boy-emulator byggd från grunden i Java. Här utforskar jag hur den gamla hårdvaran fungerar, från instruktioner till pixlar på skärmen.',
     source: 'Se källkoden på GitHub',
     gameTitle: 'Ett Game Boy-spel',
-    game: 'Mitt ännu namnlösa Game Boy-spel. Jag testar idéer i GB Studio och ritar pixelgrafiken i Aseprite.',
+    game: 'Mitt ännu namnlösa Game Boy-spel. Jag exprimenterar med assembly och ritar pixelgrafiken i Aseprite.',
     gameStatus: 'Tidig utveckling',
   },
   en: {
@@ -38,7 +38,7 @@ export const copy = {
     jboy: 'A Game Boy emulator built from scratch in Java. I’m exploring how the original hardware works, from CPU instructions to pixels on the screen.',
     source: 'View source on GitHub',
     gameTitle: 'A Game Boy game',
-    game: 'My untitled Game Boy game. I’m trying out ideas in GB Studio and drawing the pixel art in Aseprite.',
+    game: 'My untitled Game Boy game. I’m experimenting in assembly and drawing the pixel art in Aseprite.',
     gameStatus: 'Early development',
   },
 }
